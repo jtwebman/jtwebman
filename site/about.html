@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About, JT Turner</title>
+    <meta name="description" content="JT Turner has written software since 1986. How he directs Claude Code and Codex to build real software, and how he checks it." />
+    <link rel="canonical" href="https://jtwebman.com/about" />
+    <meta property="og:title" content="About, JT Turner" />
+    <meta property="og:description" content="JT Turner has written software since 1986. How he directs Claude Code and Codex to build real software, and how he checks it." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jtwebman.com/about" />
+    <meta property="og:image" content="https://jtwebman.com/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b1a26" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="preload" href="/fonts/national-park.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/css/site.css" />
+    <script type="module" src="/js/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a href="/">JT Turner</a>
+      <nav aria-label="Main">
+        <a href="/projects">Projects</a>
+        <a href="/games">Games</a>
+        <a href="/about" aria-current="page">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="banner">
+        <canvas class="river" data-bridge="1" data-back="520" data-high="14" data-yaw="-0.08" data-names="Marrow,Birlinn,Brinku,combd,Literary Salon,jpm" data-spots="1,3,5,7,10,12" aria-hidden="true"></canvas>
+        <div>
+          <h1>About</h1>
+          <p>I wrote my first code in 1986 on an IBM 8088. Forty years later I write very little of it, and I’ve never built more.</p>
+        </div>
+      </section>
+
+      <section class="me">
+        <img src="/img/jt.webp" width="200" height="200" alt="JT Turner, smiling, in a red shirt" />
+        <div class="prose">
+          <p class="lead">
+            I’m JT. I’ve been a professional software engineer since 1999, and I’m a Principal Software
+            Engineer at HARMAN International.
+          </p>
+          <p>
+            I’ve built systems that had to scale, led teams that had to ship, and mentored engineers who’ve
+            gone on to do great things. What stuck with me is that the job was never really the code. It’s
+            working out what someone needs, and being honest about whether you built it.
+          </p>
+          <p>
+            That’s why agents suit me. Claude Code and Codex took over the typing, and left me the parts I
+            was always there for: what to build, what good looks like, and when to say no.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>How I work with agents</h2>
+        <p>I direct Claude Code and Codex. This is what I’ve settled on.</p>
+        <ul class="rows">
+          <li>
+            <h3>The plan lives in the repo</h3>
+            <p>
+              My projects keep a plan with the goals and the decisions, and a backlog where each task says
+              what “done” means. An agent can stop halfway, and the next one reads those files and picks up
+              where it left off.
+            </p>
+          </li>
+          <li>
+            <h3>They run in loops, side by side</h3>
+            <p>
+              An agent takes a task, works in its own copy of the code, and keeps going until the checks
+              pass. Then it takes the next one. Several can run at once because each task names the files it
+              owns.
+            </p>
+          </li>
+          <li>
+            <h3>Another agent reviews the work</h3>
+            <p>
+              The one that wrote the code is the wrong one to judge it. So a
+              second agent, one that has seen none of the conversation, reads the change, and it can refuse.
+            </p>
+          </li>
+          <li>
+            <h3>Someone else’s tests decide</h3>
+            <p>
+              An agent’s own tests tend to agree with it. So <a href="/projects#ferrogres">Ferrogres</a> has
+              to pass PostgreSQL’s tests, and <a href="/projects#jpm">jpm</a> has to pass Google’s for
+              encryption, then install 166 real projects.
+            </p>
+          </li>
+          <li>
+            <h3>I make the calls, and measure them</h3>
+            <p>
+              I insisted that jpm use HTTP/2. We built it, benchmarked it, and it was slower in some cases
+              and used more processor time. We deleted it. The numbers get to overrule me too.
+            </p>
+          </li>
+        </ul>
+        <p class="more">
+          At work I help my team do the same, with automated code reviews and agent workflows, so we ship
+          faster and more safely.
+        </p>
+      </section>
+
+      <section>
+        <h2>Away from the terminal</h2>
+        <p>
+          I make <a href="/games">Roblox games</a> with my daughter, and run
+          <a href="https://www.youtube.com/@NoQuestsTonight">No Quests Tonight</a>, a YouTube channel of
+          video game places to fall asleep to. I also post on
+          <a href="https://www.youtube.com/@JTWebMan">my own channel</a> and on
+          <a href="https://www.tiktok.com/@jtwebman">TikTok</a>.
+        </p>
+        <a class="sign" href="/contact">Send me a message</a>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <ul>
+          <li><a href="https://github.com/jtwebman" rel="me">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jtwebman" rel="me">LinkedIn</a></li>
+          <li><a href="https://www.tiktok.com/@jtwebman" rel="me">TikTok</a></li>
+          <li><a href="https://x.com/jtwebman" rel="me">X</a></li>
+          <li><a href="https://www.youtube.com/@JTWebMan" rel="me">YouTube</a></li>
+        </ul>
+        <button class="pause" type="button" hidden>Pause motion</button>
+        <ul>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+        </ul>
+        <span>© <span class="year">2026</span> JT Turner. River and city: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></span>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,29 +1,70 @@
+# Netlify serves site/ as it is. The "build" only checks links, so a broken page never goes live.
 [build]
-  publish = "dist"
-  command = "npm run build"
+  publish = "site"
+  command = "node tools/check.mjs"
 
 [build.environment]
   NODE_VERSION = "24"
-
-[[redirects]]
-  from = "/*"
-  to = "/404"
-  status = 404
-
-[dev]
-  command = "npm run dev"
-  port = 4321
-  publish = "dist"
 
 [[headers]]
   for = "/*"
   [headers.values]
     X-Frame-Options = "DENY"
-    X-XSS-Protection = "1; mode=block"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
 [[headers]]
-  for = "/assets/*"
+  for = "/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Addresses from the old site.
+[[redirects]]
+  from = "/long-shot/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/sitemap-index.xml"
+  to = "/sitemap.xml"
+  status = 301
+
+[[redirects]]
+  from = "/projects/linksonce"
+  to = "/projects#linksonce"
+  status = 301
+
+[[redirects]]
+  from = "/projects/onyourfeet"
+  to = "/projects#onyourfeet"
+  status = 301
+
+[[redirects]]
+  from = "/projects/slowbreath"
+  to = "/projects#slowbreath"
+  status = 301
+
+[[redirects]]
+  from = "/projects/pterm"
+  to = "/projects"
+  status = 301
+
+[[redirects]]
+  from = "/projects/bigquery-local"
+  to = "/projects#bigquery-local"
+  status = 301
+
+[[redirects]]
+  from = "/projects/csv-batch"
+  to = "/projects#csv-batch"
+  status = 301
+
+[[redirects]]
+  from = "/projects/puid"
+  to = "/projects#puid"
+  status = 301
