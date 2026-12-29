@@ -3,37 +3,90 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>JT Turner, software engineer</title>
+    <title>JT Turner, principal software engineer in Beaverton, Oregon</title>
     <meta name="description" content="JT Turner is a principal software engineer in Beaverton, Oregon who directs AI agents to build databases, package managers, app frameworks and games." />
     <link rel="canonical" href="https://jtwebman.com/" />
-    <meta property="og:title" content="JT Turner, software engineer" />
+    <meta property="og:title" content="JT Turner, principal software engineer in Beaverton, Oregon" />
     <meta property="og:description" content="JT Turner is a principal software engineer in Beaverton, Oregon who directs AI agents to build databases, package managers, app frameworks and games." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jtwebman.com/" />
+    <meta property="og:site_name" content="JT Turner" />
     <meta property="og:image" content="https://jtwebman.com/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The St. Johns Bridge in Portland at dusk, seen from a wooden boat, with the words: I build things I want to see in the world." />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@jtwebman" />
+    <meta name="robots" content="max-image-preview:large" />
     <meta name="theme-color" content="#0b1a26" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/national-park.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/css/site.css" />
     <script type="module" src="/js/site.js"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "JT Turner",
-        "url": "https://jtwebman.com",
-        "image": "https://jtwebman.com/img/jt.webp",
-        "jobTitle": "Principal Software Engineer",
-        "address": { "@type": "PostalAddress", "addressLocality": "Beaverton", "addressRegion": "Oregon", "addressCountry": "US" },
-        "sameAs": [
-          "https://github.com/jtwebman",
-          "https://www.linkedin.com/in/jtwebman",
-          "https://www.tiktok.com/@jtwebman",
-          "https://x.com/jtwebman",
-          "https://www.youtube.com/@JTWebMan",
-          "https://www.youtube.com/@NoQuestsTonight"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://jtwebman.com/#site",
+            "url": "https://jtwebman.com/",
+            "name": "JT Turner",
+            "alternateName": "jtwebman",
+            "publisher": {
+              "@id": "https://jtwebman.com/#jt"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://jtwebman.com/#page",
+            "url": "https://jtwebman.com/",
+            "name": "JT Turner, principal software engineer in Beaverton, Oregon",
+            "description": "JT Turner is a principal software engineer in Beaverton, Oregon who directs AI agents to build databases, package managers, app frameworks and games.",
+            "isPartOf": {
+              "@id": "https://jtwebman.com/#site"
+            },
+            "inLanguage": "en",
+            "mainEntity": {
+              "@id": "https://jtwebman.com/#jt"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://jtwebman.com/#jt",
+            "name": "JT Turner",
+            "alternateName": "jtwebman",
+            "url": "https://jtwebman.com/",
+            "image": "https://jtwebman.com/img/jt.webp",
+            "jobTitle": "Principal Software Engineer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Beaverton",
+              "addressRegion": "Oregon",
+              "addressCountry": "US"
+            },
+            "knowsAbout": [
+              "Software engineering",
+              "AI coding agents",
+              "Claude Code",
+              "Codex",
+              "Databases",
+              "Rust",
+              "JavaScript",
+              "Roblox games"
+            ],
+            "sameAs": [
+              "https://github.com/jtwebman",
+              "https://www.linkedin.com/in/jtwebman",
+              "https://www.tiktok.com/@jtwebman",
+              "https://x.com/jtwebman",
+              "https://www.youtube.com/@JTWebMan",
+              "https://www.youtube.com/@NoQuestsTonight"
+            ]
+          }
         ]
       }
     </script>
@@ -66,7 +119,7 @@
             <p class="key">
               Scroll to take the boat up the Willamette through Portland, under all 12 bridges. Each of the six
               buoys is one of my projects, newest first. Every tree on the banks is one of my
-              <data id="trees" value="17536">17,536</data> GitHub contributions from the past year, as of
+              <data id="trees" value="17546">17,546</data> GitHub contributions from the past year, as of
               <time id="as-of" datetime="2026-12-29">December 29, 2026</time>.
             </p>
           </div>
@@ -74,7 +127,7 @@
             <li id="stop-1" data-name="Marrow" data-bridge="1">
               <h2><a href="/projects#marrow">Marrow</a></h2>
               <p class="state">Open source, brand new. Began <time datetime="2026-12-27">December 27, 2026</time>.</p>
-              <p>A database in a single file, like SQLite, that your Postgres drivers can already talk to. It’s written in Blood, a language still in pre-alpha. When Blood can’t do something Marrow needs, I report it: 15 compiler and library reports in the first three days.</p>
+              <p>A database in a single file, like SQLite, that Postgres drivers can already talk to. It’s written in Blood, a language still in pre-alpha. When Blood can’t do something Marrow needs, I report it: 15 compiler and library reports in the first three days.</p>
               <p class="links">
                 <a href="/projects#marrow">More<span class="about"> about Marrow</span></a>
                 <a href="https://github.com/jtwebman/marrow">Source</a>
@@ -83,7 +136,7 @@
             </li>
             <li id="stop-2" data-name="Birlinn" data-bridge="3">
               <h2><a href="/projects#birlinn">Birlinn</a></h2>
-              <p class="state">Open source, v0.1 alpha. Began <time datetime="2026-12-15">December 15, 2026</time>.</p>
+              <p class="state">Open source, v0.1 alpha. Began <time datetime="2026-12-14">December 14, 2026</time>.</p>
               <p>One Rust codebase for Windows, macOS, Linux, Android, iOS, TVs and the browser. Rune UI draws the interface, and I help Rune along as I go: 29 reports so far, all resolved.</p>
               <p class="links">
                 <a href="/projects#birlinn">More<span class="about"> about Birlinn</span></a>
@@ -141,7 +194,7 @@
           <li>
             <h3><a href="/projects#marrow">Marrow and Blood</a></h3>
             <p>
-              Marrow is a database in one file that your Postgres drivers can already talk to. It’s written
+              Marrow is a database in one file that Postgres drivers can already talk to. It’s written
               in Blood, a very young language, and building it is how I help Blood grow up.
             </p>
           </li>
@@ -202,12 +255,12 @@
         <div class="pair words">
           <div>
             <h3><a href="https://www.youtube.com/@JTWebMan">JTWebMan</a></h3>
-            <p>Code, AI, Roblox and whatever I’m learning this week.</p>
+            <p>Code, AI, Roblox and whatever I’m learning.</p>
           </div>
           <div>
             <h3><a href="https://www.youtube.com/@NoQuestsTonight">No Quests Tonight</a></h3>
             <p>
-              Video game places to fall asleep to: three hours of rain, crackling fires and soft original
+              Places inspired by video games, to fall asleep to: three hours of rain, crackling fires and soft original
               music. No talking.
             </p>
           </div>

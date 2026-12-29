@@ -28,11 +28,17 @@ node tools/update-trees.mjs  # replant the trees from GitHub (needs the gh CLI, 
 | `site/js/contributions.js` | GitHub contributions per day. Written by `update-trees.mjs`. |
 | `site/data/portland.bin` | River, docks, buildings, streets, woods and land height. Written by `build-map.mjs`. |
 
-To add a project, add a row to `projects.html`. The homepage only has the best
+To add a project, add a row to `projects.html` and to the `ld+json` list at the top of it, which is for search
+engines. The homepage only has the best
 six. To change one, edit its `<li>` in `.stops` in `index.html`, newest first. `data-bridge` is the bridge
 its buoy floats by, from 1 (St. Johns) to 12 (Sellwood). The other pages list the buoys on their `<canvas>`.
 
 `node tools/build-map.mjs <folder>` downloads the map again and repacks it. Only run it to change the map.
+
+## Search and link previews
+
+Each page has its own title, description and `ld+json` facts, and a 1200 by 630 picture for Slack and social media
+in `site/img/og*.jpg`. `check.mjs` makes sure none go missing. New pages also go in `sitemap.xml`.
 
 ## Map data
 

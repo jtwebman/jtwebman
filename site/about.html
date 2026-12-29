@@ -3,21 +3,99 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>About, JT Turner</title>
+    <title>About JT Turner: building software with AI agents</title>
     <meta name="description" content="JT Turner has written software since 1986. How he directs Claude Code and Codex to build real software, and how he checks it." />
     <link rel="canonical" href="https://jtwebman.com/about" />
-    <meta property="og:title" content="About, JT Turner" />
+    <meta property="og:title" content="About JT Turner: building software with AI agents" />
     <meta property="og:description" content="JT Turner has written software since 1986. How he directs Claude Code and Codex to build real software, and how he checks it." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jtwebman.com/about" />
-    <meta property="og:image" content="https://jtwebman.com/img/og.jpg" />
+    <meta property="og:site_name" content="JT Turner" />
+    <meta property="og:image" content="https://jtwebman.com/img/og-about.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The St. Johns Bridge in Portland at dusk, with the words About JT." />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@jtwebman" />
+    <meta name="robots" content="max-image-preview:large" />
     <meta name="theme-color" content="#0b1a26" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/national-park.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/css/site.css" />
     <script type="module" src="/js/site.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://jtwebman.com/about#page",
+            "url": "https://jtwebman.com/about",
+            "name": "About JT Turner: building software with AI agents",
+            "description": "JT Turner has written software since 1986. How he directs Claude Code and Codex to build real software, and how he checks it.",
+            "isPartOf": {
+              "@id": "https://jtwebman.com/#site"
+            },
+            "inLanguage": "en",
+            "mainEntity": {
+              "@id": "https://jtwebman.com/#jt"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://jtwebman.com/#jt",
+            "name": "JT Turner",
+            "alternateName": "jtwebman",
+            "url": "https://jtwebman.com/",
+            "image": "https://jtwebman.com/img/jt.webp",
+            "jobTitle": "Principal Software Engineer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Beaverton",
+              "addressRegion": "Oregon",
+              "addressCountry": "US"
+            },
+            "knowsAbout": [
+              "Software engineering",
+              "AI coding agents",
+              "Claude Code",
+              "Codex",
+              "Databases",
+              "Rust",
+              "JavaScript",
+              "Roblox games"
+            ],
+            "sameAs": [
+              "https://github.com/jtwebman",
+              "https://www.linkedin.com/in/jtwebman",
+              "https://www.tiktok.com/@jtwebman",
+              "https://x.com/jtwebman",
+              "https://www.youtube.com/@JTWebMan",
+              "https://www.youtube.com/@NoQuestsTonight"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "JT Turner",
+                "item": "https://jtwebman.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About",
+                "item": "https://jtwebman.com/about"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -65,7 +143,7 @@
           <li>
             <h3>The plan lives in the repo</h3>
             <p>
-              My projects keep a plan with the goals and the decisions, and a backlog where each task says
+              My bigger projects keep a plan with the goals and the decisions, and a backlog where each task says
               what “done” means. An agent can stop halfway, and the next one reads those files and picks up
               where it left off.
             </p>
@@ -74,15 +152,16 @@
             <h3>They run in loops, side by side</h3>
             <p>
               An agent takes a task, works in its own copy of the code, and keeps going until the checks
-              pass. Then it takes the next one. Several can run at once because each task names the files it
-              owns.
+              pass. Then it takes the next one. On <a href="https://github.com/jtwebman/ferrogres">Ferrogres</a>
+              several run at once, because each task names the files it owns.
             </p>
           </li>
           <li>
             <h3>Another agent reviews the work</h3>
             <p>
-              The one that wrote the code is the wrong one to judge it. So a
-              second agent, one that has seen none of the conversation, reads the change, and it can refuse.
+              The one that wrote the code is the wrong one to judge it. So on
+              <a href="https://github.com/jtwebman/combd">combd</a>, a second agent that has seen none of the
+              conversation reads every commit, and it can refuse.
             </p>
           </li>
           <li>
@@ -112,7 +191,7 @@
         <p>
           I make <a href="/games">Roblox games</a> with my daughter, and run
           <a href="https://www.youtube.com/@NoQuestsTonight">No Quests Tonight</a>, a YouTube channel of
-          video game places to fall asleep to. I also post on
+          places inspired by video games, to fall asleep to. I also post on
           <a href="https://www.youtube.com/@JTWebMan">my own channel</a> and on
           <a href="https://www.tiktok.com/@jtwebman">TikTok</a>.
         </p>
