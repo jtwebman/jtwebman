@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects, JT Turner</title>
+    <meta name="description" content="Databases, a package manager, an app framework, a reading app, a game platform and small web apps by JT Turner." />
+    <link rel="canonical" href="https://jtwebman.com/projects" />
+    <meta property="og:title" content="Projects, JT Turner" />
+    <meta property="og:description" content="Databases, a package manager, an app framework, a reading app, a game platform and small web apps by JT Turner." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jtwebman.com/projects" />
+    <meta property="og:image" content="https://jtwebman.com/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b1a26" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="preload" href="/fonts/national-park.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/css/site.css" />
+    <script type="module" src="/js/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a href="/">JT Turner</a>
+      <nav aria-label="Main">
+        <a href="/projects" aria-current="page">Projects</a>
+        <a href="/games">Games</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="banner">
+        <canvas class="river" data-bridge="5" data-back="250" data-high="9" data-yaw="0.12" data-names="Marrow,Birlinn,Brinku,combd,Literary Salon,jpm" data-spots="1,3,5,7,10,12" aria-hidden="true"></canvas>
+        <div>
+          <h1>Projects</h1>
+          <p>Most of these are open source, and several are young enough that I’d tell you not to trust them with real data yet. Each one says where it stands.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>On the bench</h2>
+        <ul class="rows">
+          <li id="marrow">
+            <div>
+              <h3>Marrow</h3>
+              <p class="state">Open source. Brand new, for trying out.</p>
+            </div>
+            <div>
+              <p>A database that runs like SQLite and speaks Postgres: one file, nothing to set up, and the Postgres drivers you already use just work. It has transactions, every kind of join, JSON, arrays and about 350 of Postgres’s functions.</p>
+              <p>Marrow is written in <a href="https://blood-lang.org">Blood</a>, a fast language that is still in pre-alpha. When Marrow hits something Blood can’t do, I don’t work around it. I narrow it down and send it to the Blood team: 15 compiler and library reports in the first three days.</p>
+              <p class="links">
+                <a href="https://github.com/jtwebman/marrow">Source</a>
+                <a href="https://blood-lang.org">Blood</a>
+                <a href="https://github.com/anomalyco/blood/issues?q=author%3Ajtwebman">My Blood reports</a>
+              </p>
+            </div>
+          </li>
+          <li id="birlinn">
+            <div>
+              <h3>Birlinn</h3>
+              <p class="state">Open source. v0.1 alpha.</p>
+            </div>
+            <div>
+              <p>One codebase, every shore. Birlinn is an app framework for Rust that targets Windows, macOS, Linux, Android, iOS and the browser, with Android TV and Fire TV too.</p>
+              <p>It draws with <a href="https://github.com/anomalyco/rune">Rune UI</a>, and the two are growing up together. I’ve sent Rune 29 reports, from crashes on old Android phones to screen reader gaps on iOS, and all 29 are resolved.</p>
+              <p class="links">
+                <a href="https://birlinn.dev">birlinn.dev</a>
+                <a href="https://github.com/jtwebman/birlinn">Source</a>
+                <a href="https://github.com/anomalyco/rune/issues?q=author%3Ajtwebman">My Rune reports</a>
+              </p>
+            </div>
+          </li>
+          <li id="combd">
+            <div>
+              <h3>combd</h3>
+              <p class="state">Open source.</p>
+            </div>
+            <div>
+              <p>Durable Objects on your own machines. Every chat room, game or document gets its own tiny server with its own SQLite database, sealed in a WebAssembly sandbox. When one crashes, only that one goes down.</p>
+              <p>Its own site runs on it.</p>
+              <p class="links">
+                <a href="https://combd.dev">combd.dev</a>
+                <a href="https://docs.combd.dev/quickstart.html">Try it in ten minutes</a>
+                <a href="https://github.com/jtwebman/combd">Source</a>
+              </p>
+            </div>
+          </li>
+          <li id="literary-salon">
+            <div>
+              <h3>Literary Salon</h3>
+              <p class="state">Mobile app coming soon.</p>
+            </div>
+            <div>
+              <p>A place to track what you read and talk about it with people you like. Book clubs have threads by chapter, so nobody spoils the ending. There are no star ratings: you disliked it, liked it or loved it.</p>
+              <p>It imports from Goodreads and StoryGraph, works offline, has no ads and never sells reader data. The apps are built with Birlinn and Rune UI.</p>
+              <p class="links">
+                <a href="https://literarysalon.app">literarysalon.app</a>
+              </p>
+            </div>
+          </li>
+          <li id="brinku">
+            <div>
+              <h3>Brinku</h3>
+              <p class="state">In development.</p>
+            </div>
+            <div>
+              <p>A game platform for the way games are starting to get made: you direct, any AI you like does the building, and friends play from a link. A game is a folder of text files, so you can take it with you.</p>
+              <p>It runs on its own Rust engine, with tools that let an AI playtest a level, watch the recording and fix what it sees.</p>
+              <p class="links">
+                <a href="https://brinku.com">brinku.com</a>
+              </p>
+            </div>
+          </li>
+          <li id="jpm">
+            <div>
+              <h3>jpm</h3>
+              <p class="state">Open source.</p>
+            </div>
+            <div>
+              <p>A package manager for JavaScript in one 2 MB program. It reads the lockfile you already have, whether that came from npm, pnpm, yarn or bun, and won’t run a package’s install scripts until you approve them.</p>
+              <p>On Linux it was the fastest of eight package managers in 9 of 12 benchmarks. Claude Code wrote every line.</p>
+              <p class="links">
+                <a href="https://getjpm.sh">getjpm.sh</a>
+                <a href="https://github.com/jtwebman/jpm">Source</a>
+              </p>
+            </div>
+          </li>
+          <li id="bigquery-local">
+            <div>
+              <h3>bigquery-local</h3>
+              <p class="state">Open source. Stable, 1.0.</p>
+            </div>
+            <div>
+              <p>Google BigQuery on your laptop, so your tests don’t have to touch the real one or pay for it. Point any BigQuery client at it, with no code changes.</p>
+              <p class="links">
+                <a href="https://github.com/jtwebman/bigquery-local">Source</a>
+                <a href="https://hub.docker.com/r/jtwebman/bigquery-local">Docker image</a>
+              </p>
+            </div>
+          </li>
+          <li id="ferrogres">
+            <div>
+              <h3>Ferrogres</h3>
+              <p class="state">Open source. Not ready for real data.</p>
+            </div>
+            <div>
+              <p>PostgreSQL 19, written again from a blank page in Rust. It opens data folders made by the real thing and passes all 243 of PostgreSQL’s own regression tests. Now the work is making it as fast.</p>
+              <p class="links">
+                <a href="https://github.com/jtwebman/ferrogres">Source</a>
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Small web apps</h2>
+        <ul class="rows">
+          <li id="linksonce">
+            <div>
+              <h3>LinksOnce</h3>
+              <p class="state">Pay once, $19.</p>
+            </div>
+            <div>
+              <p>A link in bio page without the monthly bill. Pay once, keep it forever, and export it to host wherever you like. My own bio page runs on it.</p>
+              <p class="links">
+                <a href="https://linksonce.app">linksonce.app</a>
+                <a href="https://bio.jtwebman.com">See mine</a>
+              </p>
+            </div>
+          </li>
+          <li id="onyourfeet">
+            <div>
+              <h3>On Your Feet</h3>
+              <p class="state">Open source. Free.</p>
+            </div>
+            <div>
+              <p>A desk timer that tells you to get up and walk for five minutes. No login, no tracking.</p>
+              <p class="links">
+                <a href="https://onyourfeet.app">onyourfeet.app</a>
+                <a href="https://github.com/jtwebman/onyourfeet">Source</a>
+              </p>
+            </div>
+          </li>
+          <li id="slowbreath">
+            <div>
+              <h3>Slow Breath</h3>
+              <p class="state">Open source. Free.</p>
+            </div>
+            <div>
+              <p>A full screen pacer for box breathing and 4-7-8 breathing. Follow the shape and calm down.</p>
+              <p class="links">
+                <a href="https://slowbreath.app">slowbreath.app</a>
+                <a href="https://github.com/jtwebman/slowbreath">Source</a>
+              </p>
+            </div>
+          </li>
+          <li id="hitsonce">
+            <div>
+              <h3>HitsOnce</h3>
+              <p class="state">Open source.</p>
+            </div>
+            <div>
+              <p>Website analytics you run on your own Cloudflare account. It tells people from bots and needs no cookie banner.</p>
+              <p class="links">
+                <a href="https://github.com/jtwebman/hitsonce">Source</a>
+              </p>
+            </div>
+          </li>
+          <li id="puid">
+            <div>
+              <h3>puid</h3>
+              <p class="state">Open source. A joke, fully built.</p>
+            </div>
+            <div>
+              <p>The Probably Unique IDentifier: a counter in a trench coat, served from the cloud, with an API, SDKs in half a dozen languages and a browser extension.</p>
+              <p class="links">
+                <a href="https://puid.dev">puid.dev</a>
+                <a href="https://github.com/jtwebman/puid">Source</a>
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Node.js libraries</h2>
+        <ul class="rows">
+          <li id="coveralls-next">
+            <div>
+              <h3>coveralls-next</h3>
+              <p class="state">Open source. 729,000 downloads in the past year.</p>
+            </div>
+            <div>
+              <p>Sends your test coverage to Coveralls. The original package stopped being maintained, so I rewrote it and keep it running.</p>
+              <p class="links">
+                <a href="https://www.npmjs.com/package/coveralls-next">npm</a>
+                <a href="https://github.com/jtwebman/coveralls-next">Source</a>
+              </p>
+            </div>
+          </li>
+          <li id="csv-batch">
+            <div>
+              <h3>csv-batch</h3>
+              <p class="state">Open source. 118,000 downloads in the past year.</p>
+            </div>
+            <div>
+              <p>Reads huge CSV files a batch at a time without filling up memory. No dependencies.</p>
+              <p class="links">
+                <a href="https://www.npmjs.com/package/csv-batch">npm</a>
+                <a href="https://github.com/jtwebman/csv-batch">Source</a>
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Smaller experiments</h2>
+        <ul class="small">
+          <li><a href="https://github.com/jtwebman/smithly">Smithly</a>: a control room where Claude Code plans, Codex writes the code and a person approves</li>
+          <li><a href="https://github.com/jtwebman/zvex">zvex</a>: a vector database that squeezes vectors down to a few bits</li>
+          <li><a href="https://github.com/jtwebman/pg_ledger">pg_ledger</a>: Postgres tables that remember every past version of a row</li>
+          <li><a href="https://github.com/jtwebman/openreturn">OpenReturn</a>: tax prep that keeps your return on your own computer</li>
+          <li><a href="https://github.com/jtwebman/simple-neon-proxy">simple-neon-proxy</a>: use the Neon database driver with a local Postgres</li>
+          <li><a href="https://github.com/jtwebman/swagger-ui-firebase-auth">swagger-ui-firebase-auth</a>: sign in to Swagger UI with Firebase</li>
+          <li><a href="https://github.com/jtwebman/deflate">deflate</a>: unzips a stream and knows exactly where it ended</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <ul>
+          <li><a href="https://github.com/jtwebman" rel="me">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jtwebman" rel="me">LinkedIn</a></li>
+          <li><a href="https://www.tiktok.com/@jtwebman" rel="me">TikTok</a></li>
+          <li><a href="https://x.com/jtwebman" rel="me">X</a></li>
+          <li><a href="https://www.youtube.com/@JTWebMan" rel="me">YouTube</a></li>
+        </ul>
+        <button class="pause" type="button" hidden>Pause motion</button>
+        <ul>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+        </ul>
+        <span>© <span class="year">2026</span> JT Turner. River and city: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></span>
+      </div>
+    </footer>
+  </body>
+</html>
