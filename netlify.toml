@@ -23,6 +23,13 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
+# One address for everything, so search engines don't see the site twice.
+[[redirects]]
+  from = "https://jtwebman.netlify.app/*"
+  to = "https://jtwebman.com/:splat"
+  status = 301
+  force = true
+
 # Addresses from the old site.
 [[redirects]]
   from = "/long-shot/*"
